@@ -1,0 +1,9 @@
+AddressSanitizer + UndefinedBehaviorSanitizer (gcc -fsanitize=address,undefined)
+       (фактически: RAT_OK, циклов 100000, занято 0 байт, пик 396 байт)
+
+== Итог ==
+[PASS] Утечки после всех проверок | вход: memtrack_live_bytes() | ожидается: 0 | получено: 0
+Total: 86
+Passed: 86
+Failed: 0
+Проверок выполнено: 86, пройдено: 86

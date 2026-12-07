@@ -1,0 +1,14 @@
+[
+  {
+    "radicand": "100",
+    "finished": true,
+    "seconds": 0.0252,
+    "numerator_digits": 133,
+    "denominator_digits": 132
+  },
+  {
+    "radicand": "10000",
+    "finished": false,
+    "timeout_seconds": 60
+  }
+]

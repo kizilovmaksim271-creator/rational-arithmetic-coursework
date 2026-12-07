@@ -1,0 +1,5 @@
+Модульные тесты на Си (tests)                  Total:    86  Passed:    86  Failed:   0  Skipped: 0  код: 0  лог: results/test_library.txt
+Сверка с fractions.Fraction                    Total:  1582  Passed:  1582  Failed:   0  Skipped: 0  код: 0  лог: results/test_reference.txt
+Графическая оболочка (логика и окно)           Total:    32  Passed:    32  Failed:   0  Skipped: 1  код: 0  лог: results/test_gui.txt
+Консольное приложение                          Total:    13  Passed:    13  Failed:   0  Skipped: 0  код: 0  лог: results/test_console.txt
+ИТОГ: все наборы пройдены

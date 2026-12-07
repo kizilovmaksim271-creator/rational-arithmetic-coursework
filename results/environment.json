@@ -1,0 +1,18 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "os_release": "Windows 11 (сборка 26300)",
+  "os_version": "10.0.26300",
+  "os_bits": 64,
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+  "memory_gb": "15.7",
+  "gcc_path": "C:\\MinGW\\bin\\gcc.EXE",
+  "gcc_version_line": "gcc (MinGW.org GCC-6.3.0-1) 6.3.0",
+  "gcc_version": "6.3.0",
+  "gcc_target": "mingw32",
+  "gcc_bits": 32,
+  "python_version": "3.12.0",
+  "python_executable": "C:\\Users\\Huawei\\AppData\\Local\\Programs\\Python\\Python312-32\\python.exe",
+  "python_bits": 32,
+  "tk_version": "8.6",
+  "git_version": ""
+}

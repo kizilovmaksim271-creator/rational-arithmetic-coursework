@@ -1,0 +1,30 @@
+# Результаты сборки
+*.o
+*.a
+*.exe
+*.dll
+*.so
+*.dylib
+build/
+build-cmake/
+
+# Python
+__pycache__/
+*.pyc
+
+# Временные и служебные файлы
+*.tmp
+*.log
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Секреты
+.env
+*.pem
+*.key

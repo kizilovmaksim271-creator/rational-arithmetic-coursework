@@ -1,0 +1,30 @@
+Valgrind memcheck
+valgrind-3.22.0
+==853== Memcheck, a memory error detector
+==853== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==853== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==853== Command: ./build/tests
+==853== 
+== Т0. Длинная арифметика и учёт памяти ==
+== Т1. Операции над дробями, сравнение, корень, double ==
+== Т2. Ошибочные входные данные ==
+== Т3. Отказы выделения памяти ==
+== Т4. Массовое создание и уничтожение ==
+== Итог ==
+Total: 86
+Passed: 86
+Failed: 0
+==853== 
+==853== HEAP SUMMARY:
+==853==     in use at exit: 0 bytes in 0 blocks
+==853==   total heap usage: 4,263,169 allocs, 4,263,169 frees, 151,305,374 bytes allocated
+==853== 
+==853== All heap blocks were freed -- no leaks are possible
+==853== 
+==853== For lists of detected and suppressed errors, rerun with: -s
+==853== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+--- консольное приложение, режим 1 и 6
+==857== HEAP SUMMARY:
+==857==     in use at exit: 0 bytes in 0 blocks
+==857== All heap blocks were freed -- no leaks are possible
+==857== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

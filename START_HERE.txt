@@ -1,0 +1,16 @@
+START HERE / С ЧЕГО НАЧАТЬ
+
+1. Распакуйте архив в C:\Projects (получится C:\Projects\rational-arithmetic-coursework).
+2. Откройте папку в VS Code: Файл -> Открыть папку.
+3. Терминал (CMD) в корне проекта:
+     python scripts\check_environment.py
+     build.bat
+     python scripts\run_all_tests.py
+     python scripts\run_benchmarks.py
+   Если GCC 32-битный, а Python 64-битный, вместо python пишите py -3.12-32.
+4. Снимок окна: results\screenshots\main_window.png.
+5. Заполнение курсовой (оригинал не меняется):
+     python scripts\fill_coursework.py "C:\Projects\kursovaya.docx"
+
+Подробно - в README.md и в пошаговой инструкции (Claude Doc).
+Папка results\reference_linux - эталонные логи, полученные в Linux; в курсовую идут только ваши результаты.
